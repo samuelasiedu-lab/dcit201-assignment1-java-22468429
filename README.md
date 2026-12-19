@@ -25,6 +25,14 @@ Rejected phone: Invalid phone
 Akosua Mensah (024****234): GHS 5400.00
 Nana Osei (055****987): GHS 350.00
 '''
+# Question 2 (Inheritance)
+```
+2023 Toyota Corolla | GHS 380.00/day | Car (4 doors) -> 3d: GHS 1275.00, 8d: GHS 3400.00
+2024 Haojue Lucky | GHS 140.00/day | Moto (150cc) -> 3d: GHS 420.00, 8d: GHS 952.00
+2022 DAF XF | GHS 920.00/day | Truck (12.0t) -> 3d: GHS 5820.00, 8d: GHS 15520.00
+2025 BYD Atto 3 | GHS 460.00/day | Car (4 doors) | EV (60kWh) -> 3d: GHS 1363.50, 8d: GHS 3636.00
+Direct Car check: 2023 Toyota Corolla
+```
 ## Notes
 Pending answers for Questions 1 to 4.
 
