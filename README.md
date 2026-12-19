@@ -11,8 +11,20 @@
 - Q4: `cd q4-abstraction && javac *.java && java NotificationTest`
 
 ## Outputs
-Pending test runs.
-
+# Question 1 (Encapsulation)
+'''
+Deposit 6200: true
+Deposit -20: false
+Wrong PIN withdraw: false
+Withdraw 450: true
+Transfer 350 to Nana: true
+Withdraw > balance: false
+Exceed daily limit: false
+Change PIN: true
+Rejected phone: Invalid phone
+Akosua Mensah (024****234): GHS 5400.00
+Nana Osei (055****987): GHS 350.00
+'''
 ## Notes
 Pending answers for Questions 1 to 4.
 
