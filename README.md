@@ -33,6 +33,14 @@ Nana Osei (055****987): GHS 350.00
 2025 BYD Atto 3 | GHS 460.00/day | Car (4 doors) | EV (60kWh) -> 3d: GHS 1363.50, 8d: GHS 3636.00
 Direct Car check: 2023 Toyota Corolla
 ```
+# Question 3 (Polymorphism)
+```
+Kwame Boateng [EMP-101] (Full-Time): GHS 5150.00
+Ama Serwaa [EMP-102] (Part-Time): GHS 3380.00
+Kojo Appiah [EMP-103] (Contract): GHS 4300.00
+Efua Darko [EMP-104] (Full-Time): GHS 6300.00
+Total Payroll: GHS 19130.00
+```
 ## Notes
 Pending answers for Questions 1 to 4.
 
