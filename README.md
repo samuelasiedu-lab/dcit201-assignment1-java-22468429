@@ -41,8 +41,23 @@ Kojo Appiah [EMP-103] (Contract): GHS 4300.00
 Efua Darko [EMP-104] (Full-Time): GHS 6300.00
 Total Payroll: GHS 19130.00
 ```
+# Question 4 (Abstraction)
+```
+Preview: [EMAIL -> asiedu@ug.edu.gh] Assignment 1 rubric posted.
+Sent EMAIL to asiedu@ug.edu.gh | Subject: DCIT 201 Grades | Body: Assignment 1 rubric posted.
+Preview: [SMS -> 0245511234] MoMo alert: GHS 350.00 received.
+Sent SMS to 0245511234: MoMo alert: GHS 350.00 received.
+Preview: [PUSH -> Samuel] New message on Sakai.
+Sent PUSH to Samuel (dev-accra-01): New message on Sakai.
+```
 ## Notes
-Pending answers for Questions 1 to 4.
-
+- Question 1 (Encapsulation):
+ Private fields (`balance`, `pin`, `dailyWithdrawn`) prevent direct tampering. All updates pass through validated methods (`deposit`, `withdraw`, `transfer`, `changePin`), enforcing the GHS 5,000.00 daily withdrawal cap and masking phone digits in `toString()`.
+- Question 2 (Inheritance):
+ Subclasses (`Car`, `Motorcycle`, `Truck`, `ElectricCar`) extend `Vehicle` and reuse `super` constructors and cost calculations. Attempting to override the `final` method `getVehicleInfo()` in a subclass causes a `javac` compile-time error (`overridden method is final`).
+- Question 3 (Polymorphism):
+Storing `FullTimeEmployee`, `PartTimeEmployee`, and `ContractEmployee` objects inside a single `List<Employee>` allows `Payroll` to compute salaries dynamically at runtime without type checks.
+- Question 4 (Abstraction):
+ `Notification` defines the shared template and abstract `send()` contract implemented by `EmailNotification`, `SMSNotification`, and `PushNotification`. Attempting direct instantiation via `new Notification(...)` causes a `javac` compile-time error (`Notification is abstract; cannot be instantiated`).
 ## AI Usage
-Used an AI assistant for setup guidance and drafting; will verify and test all code myself.
+I used an AI assistant for (Gemini) troubleshooting code and giving me guides while structuring the four OOP modules (`q1-encapsulation` through `q4-abstraction`), configuring `.gitignore` and `README.md`, and resolving Git workflow steps. Every Java class was manually implemented, compiled with `javac`, tested locally in VS Code, and verified against all assignment requirements before pushing to GitHub. setup guidance and drafting; will verify and test all code myself.
